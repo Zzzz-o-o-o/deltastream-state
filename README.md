@@ -1,5 +1,11 @@
 # DeltaStream State Compression, Archive Co-Training & Fujitsu PHOTON Benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25119924.svg)](https://doi.org/10.5281/zenodo.25119924)
+
+- **Preprint (English PDF)**: [`preprint/DeltaStream_State_Archive_Preprint_en.pdf`](preprint/DeltaStream_State_Archive_Preprint_en.pdf) ([Typst Source](preprint/DeltaStream_State_Archive_Preprint_en.typ))
+- **Preprint (日本語版 PDF)**: [`preprint/DeltaStream_State_Archive_Preprint_ja.pdf`](preprint/DeltaStream_State_Archive_Preprint_ja.pdf) ([Typst Source](preprint/DeltaStream_State_Archive_Preprint_ja.typ))
+- **Zenodo Record / DOI**: [`10.5281/zenodo.25119924`](https://doi.org/10.5281/zenodo.25119924) — Author: **Zzzz...**
+
 Controlled empirical benchmark comparing four long-context autoregressive LLM architectures on consumer GPU hardware (NVIDIA GeForce RTX 4060, 8 GB VRAM):
 
 1. **RoPE Transformer (`MHA` / `GQA`)** — Horizontal $O(T)$ KV-cache baseline.
@@ -37,7 +43,10 @@ Full experimental tables, ablations, and architectural diagnostics are documente
 - `scripts/`
   - Verification suites: `verify_core.py`, `verify_cotrain_archive.py`, `verify_photon.py`
   - Benchmark runners: `train_models.py`, `train_mqar_fair.py`, `run_phase0.py`, `run_phase1_2_3.py`, `run_phase4_longctx.py`, `run_df_archive_eval.py`, `run_cotrain_lm_experiment.py`, `run_decoupled_cotrain.py`, `run_photon_lm_experiment.py`, `run_photon_mqar_and_scaling.py`
-  - Plotting scripts: `generate_plots.py`, `plot_cotrain_results.py`, `plot_photon_comparison.py`
+  - Plotting & preprint compiler scripts: `generate_plots.py`, `plot_cotrain_results.py`, `plot_photon_comparison.py`, `compile_preprints.py`
+- `preprint/`
+  - `DeltaStream_State_Archive_Preprint_en.typ` / `.pdf` — English academic preprint (`DOI: 10.5281/zenodo.25119924`).
+  - `DeltaStream_State_Archive_Preprint_ja.typ` / `.pdf` — Japanese academic preprint (`DOI: 10.5281/zenodo.25119924`).
 - `results/`
   - `experiment_report.md` — Comprehensive Japanese technical report covering Phases 0–6.
   - `*.json`, `*.csv`, and `plots/fig1_*.png` .. `plots/fig6_*.png` — Raw benchmark measurements and figures.
@@ -71,7 +80,19 @@ python scripts/run_photon_mqar_and_scaling.py
 
 ---
 
-## References
+## Citation & References
 
-- **DeltaStream**: *DeltaStream: Complementary Three-Tier Constant-State Autoregressive Language Modeling*, Zenodo Preprint [`25099160`](https://zenodo.org/records/25099160).
+```bibtex
+@misc{zzzz2026deltastream_state_archive,
+  author       = {Zzzz...},
+  title        = {Overcoming the O(1)-State Capacity Wall in Constant-Memory Sequence Models: State Compression, Decoupled-Key System-RAM Archive Co-Training, and Cross-Paradigm Benchmarking against Transformers and PHOTON},
+  year         = {2026},
+  month        = dec,
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25119924},
+  url          = {https://doi.org/10.5281/zenodo.25119924}
+}
+```
+
+- **DeltaStream**: *DeltaStream: A Three-Tier O(1)-State Sequence Architecture with Tied-Key Iterative Depth*, Zenodo Preprint [`10.5281/zenodo.25099160`](https://zenodo.org/records/25099160).
 - **PHOTON**: Yuma Ichikawa, Naoya Takagi, Takumi Nakagawa, Yuzi Kanazawa, Akira Sakai (Fujitsu Limited / RIKEN / Institute of Science Tokyo / Tokai University), *PHOTON: Hierarchical Autoregressive Modeling for Lightspeed and Memory-Efficient Language Generation*, [`arXiv:2512.20687`](https://arxiv.org/abs/2512.20687) (2026).
