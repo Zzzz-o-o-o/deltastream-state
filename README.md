@@ -31,6 +31,22 @@ Full experimental tables, ablations, and architectural diagnostics are documente
 
 ---
 
+## Scale-Up Validation: Qwen4-35B-A3B (Base vs Abliterated) DF-Retain & DF-Retrain
+
+We scaled Phase 4 (`E5/E8-DF-Retain`) and Phase 5 (`DF-Retrain`: Decoupled-QK + Scale-Matched Archive Retrieval Gate) to the 57B-total / 35B-A3B hybrid MoE model **`Qwen/Qwen4-35B-A3B`** (30 Gated DeltaNet layers + 10 Qwen Sparse Attention layers) and its refusal-ablated counterpart **`huihui-ai/Huihui-Qwen4-35B-A3B-abliterated`** (layers 3–31 output projections) on an RTX PRO 6000 Blackwell (96 GB VRAM, PLE CPU offload):
+
+- **Pareto Dominance at 35B-A3B Scale**: With only 30 steps of frozen-base `DF-Retrain` (64.9M adapter params = `0.11%` of total weights, `130 MB`), strict $O(1)$ GPU state compression (`E8-RAM-SVD32`: **`8.36 MB`**, **7.52× smaller** than uncompressed `62.91 MB`) + CPU System-RAM archiving improves long-context PPL over uncompressed `B0` on both models (**Base `12.49 → 12.16`**, **Abliterated `12.61 → 12.25`**) with `100%` (3/3) multi-needle recall.
+- **High-Rank Spectral Diffusion & Deep-Layer Amplification**: Although static abliteration weight diffs $\Delta W$ are `99.80%–99.86%` Rank-1 (`~3.6%` relative norm), Gated DeltaNet recurrence diffuses $\Delta S$ into a **1.7×–1.8× higher effective rank** (`42–47 / 128`) and amplifies state divergence up to **`82.1%`** in weight-identical deep layers (`L32–L38`).
+- **Mirror-Inversion Law in Backward Retraining**: While forward state diffs are strictly `0%` in identical shallow layers (`L0–L2`) and peak in `L32–L38`, backward-propagated gradients traverse all 29 abliterated Jacobians (`L31 → L3`), causing **`L0–L2` to exhibit the largest adapter gate divergence** (`step-1 grad rel=1.031`, `final gate_proj rel=0.889`, `cos=0.599`), whereas Decoupled-QK lexical keys stay **`99.3%` aligned** across all 30 layers.
+
+![Qwen4-35B-A3B Mirror-Inversion Law](experiments/qwen4_35b_a3b/results/plots/fig4_mirror_inversion_backward_vs_forward.png)
+
+- **Full Report & Data**: [`experiments/qwen4_35b_a3b/results/experiment_report.md`](experiments/qwen4_35b_a3b/results/experiment_report.md)
+- **Code & Plots**: [`experiments/qwen4_35b_a3b/`](experiments/qwen4_35b_a3b/)
+- **Trained Adapter Weights (Base & Abliterated, 130 MB each)**: GitHub Release [`v0.2-qwen4-df-retrain`](https://github.com/Zzzz-o-o-o/deltastream-state/releases/tag/v0.2-qwen4-df-retrain)
+
+---
+
 ## Repository Structure
 
 - `src/`

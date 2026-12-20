@@ -1,0 +1,19 @@
+{
+  "vram_after_load": {
+    "alloc_gb": 70.611,
+    "peak_gb": 73.087
+  },
+  "num_wrapped_deltanet_layers": 30,
+  "num_trainable_adapter_params": 65009280,
+  "b0_vs_chunked_fp32_max_diff": 1.71875,
+  "b0_vs_chunked_fp32_top1": 0.9791666865348816,
+  "qat_causality_future_leak": 0.0,
+  "qat_vs_ram_parity": {
+    "kld": 0.575994,
+    "jsd": 0.112502,
+    "top1_agree": 0.541667
+  },
+  "backward_adapters_with_grad": 30,
+  "backward_layer0_grad_norm": 0.21889020141679794,
+  "backward_layer38_grad_norm": 0.3952672595041804
+}

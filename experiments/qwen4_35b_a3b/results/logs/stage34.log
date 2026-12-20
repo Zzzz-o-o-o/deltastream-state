@@ -1,0 +1,55 @@
+[Init] Loading Qwen4-35B-A3B from /workspace/models/Qwen4-35B-A3B (PLE CPU offload, use_kernels=False)...
+Detected NVIDIA Blackwell (sm120) with Triton 3.4.0. Blackwell requires Triton >= 3.7.1 (3.9.0 recommended); older versions can hit CUDA illegal memory accesses in kernels such as GDN2. Please upgrade Triton.
+Loading weights:   0%|          | 0/1308 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1308 [00:01<31:31,  1.45s/it]Loading weights:   0%|          | 2/1308 [00:03<33:12,  1.53s/it]Loading weights:   1%|          | 16/1308 [00:03<02:45,  7.81it/s]Loading weights:   2%|▏         | 21/1308 [00:05<05:20,  4.01it/s]Loading weights:   3%|▎         | 39/1308 [00:05<02:05, 10.10it/s]Loading weights:   4%|▎         | 46/1308 [00:08<03:30,  5.99it/s]Loading weights:   4%|▍         | 56/1308 [00:08<02:21,  8.84it/s]Loading weights:   4%|▍         | 56/1308 [00:20<02:21,  8.84it/s]Loading weights:   5%|▍         | 60/1308 [00:58<44:46,  2.15s/it]Loading weights:  19%|█▊        | 245/1308 [00:59<03:17,  5.37it/s]Loading weights:  20%|█▉        | 256/1308 [01:01<03:16,  5.35it/s]Loading weights:  20%|██        | 265/1308 [01:01<03:00,  5.77it/s]Loading weights:  21%|██        | 273/1308 [01:03<03:08,  5.50it/s]Loading weights:  22%|██▏       | 284/1308 [01:04<02:48,  6.08it/s]Loading weights:  22%|██▏       | 289/1308 [01:06<02:58,  5.72it/s]Loading weights:  23%|██▎       | 302/1308 [01:06<02:15,  7.43it/s]Loading weights:  24%|██▍       | 313/1308 [01:06<01:45,  9.40it/s]Loading weights:  24%|██▍       | 319/1308 [01:08<02:32,  6.51it/s]Loading weights:  26%|██▌       | 337/1308 [01:09<01:34, 10.30it/s]Loading weights:  26%|██▌       | 343/1308 [01:12<02:36,  6.15it/s]Loading weights:  28%|██▊       | 361/1308 [01:12<01:34, 10.00it/s]Loading weights:  28%|██▊       | 368/1308 [01:15<02:37,  5.98it/s]Loading weights:  29%|██▉       | 380/1308 [01:16<02:14,  6.90it/s]Loading weights:  29%|██▉       | 384/1308 [01:18<03:02,  5.06it/s]Loading weights:  30%|███       | 398/1308 [01:19<01:54,  7.97it/s]Loading weights:  31%|███▏      | 409/1308 [01:19<01:21, 11.08it/s]Loading weights:  32%|███▏      | 415/1308 [01:22<02:31,  5.90it/s]Loading weights:  33%|███▎      | 431/1308 [01:22<01:28,  9.95it/s]Loading weights:  34%|███▎      | 439/1308 [01:25<02:27,  5.91it/s]Loading weights:  35%|███▍      | 456/1308 [01:25<01:27,  9.71it/s]Loading weights:  35%|███▌      | 464/1308 [01:30<02:53,  4.87it/s]Loading weights:  36%|███▋      | 476/1308 [01:31<02:20,  5.92it/s]Loading weights:  37%|███▋      | 480/1308 [01:33<02:55,  4.71it/s]Loading weights:  38%|███▊      | 494/1308 [01:33<01:48,  7.52it/s]Loading weights:  38%|███▊      | 503/1308 [01:33<01:22,  9.79it/s]Loading weights:  39%|███▉      | 509/1308 [01:34<01:31,  8.71it/s]Loading weights:  39%|███▉      | 513/1308 [01:36<02:14,  5.90it/s]Loading weights:  40%|████      | 529/1308 [01:36<01:13, 10.54it/s]Loading weights:  41%|████      | 533/1308 [01:37<01:31,  8.45it/s]Loading weights:  41%|████      | 536/1308 [01:39<02:24,  5.34it/s]Loading weights:  42%|████▏     | 552/1308 [01:39<01:15, 10.05it/s]Loading weights:  43%|████▎     | 557/1308 [01:40<01:29,  8.42it/s]Loading weights:  43%|████▎     | 560/1308 [01:42<02:22,  5.25it/s]Loading weights:  44%|████▎     | 572/1308 [01:43<01:51,  6.59it/s]Loading weights:  44%|████▍     | 574/1308 [01:46<02:59,  4.08it/s]Loading weights:  45%|████▍     | 588/1308 [01:46<01:35,  7.50it/s]Loading weights:  46%|████▌     | 601/1308 [01:46<00:59, 11.79it/s]Loading weights:  46%|████▋     | 607/1308 [01:50<02:10,  5.38it/s]Loading weights:  47%|████▋     | 620/1308 [01:50<01:20,  8.57it/s]Loading weights:  48%|████▊     | 627/1308 [01:50<01:05, 10.37it/s]Loading weights:  48%|████▊     | 633/1308 [01:53<02:04,  5.41it/s]Loading weights:  50%|████▉     | 649/1308 [01:53<01:09,  9.55it/s]Loading weights:  50%|█████     | 655/1308 [01:56<02:02,  5.34it/s]Loading weights:  51%|█████     | 668/1308 [01:57<01:36,  6.63it/s]Loading weights:  51%|█████▏    | 672/1308 [01:59<02:11,  4.83it/s]Loading weights:  52%|█████▏    | 684/1308 [02:00<01:22,  7.57it/s]Loading weights:  53%|█████▎    | 689/1308 [02:00<01:09,  8.92it/s]Loading weights:  53%|█████▎    | 697/1308 [02:00<00:52, 11.72it/s]Loading weights:  54%|█████▎    | 702/1308 [02:03<01:57,  5.15it/s]Loading weights:  55%|█████▌    | 721/1308 [02:03<00:56, 10.40it/s]Loading weights:  56%|█████▌    | 727/1308 [02:06<01:43,  5.61it/s]Loading weights:  57%|█████▋    | 744/1308 [02:06<00:59,  9.54it/s]Loading weights:  57%|█████▋    | 750/1308 [02:09<01:39,  5.61it/s]Loading weights:  58%|█████▊    | 764/1308 [02:11<01:16,  7.09it/s]Loading weights:  59%|█████▊    | 768/1308 [02:13<01:41,  5.30it/s]Loading weights:  60%|█████▉    | 780/1308 [02:13<01:05,  8.09it/s]Loading weights:  60%|██████    | 785/1308 [02:13<00:55,  9.48it/s]Loading weights:  61%|██████    | 792/1308 [02:13<00:43, 11.88it/s]Loading weights:  61%|██████    | 797/1308 [02:14<00:57,  8.96it/s]Loading weights:  61%|██████    | 801/1308 [02:16<01:34,  5.34it/s]Loading weights:  62%|██████▏   | 817/1308 [02:16<00:45, 10.69it/s]Loading weights:  63%|██████▎   | 822/1308 [02:19<01:33,  5.18it/s]Loading weights:  64%|██████▍   | 840/1308 [02:19<00:47,  9.78it/s]Loading weights:  65%|██████▍   | 846/1308 [02:23<01:24,  5.47it/s]Loading weights:  66%|██████▌   | 860/1308 [02:24<01:03,  7.01it/s]Loading weights:  66%|██████▌   | 864/1308 [02:26<01:25,  5.19it/s]Loading weights:  67%|██████▋   | 878/1308 [02:26<00:51,  8.35it/s]Loading weights:  68%|██████▊   | 887/1308 [02:26<00:39, 10.77it/s]Loading weights:  68%|██████▊   | 893/1308 [02:29<01:14,  5.60it/s]Loading weights:  70%|██████▉   | 913/1308 [02:29<00:37, 10.62it/s]Loading weights:  70%|███████   | 919/1308 [02:33<01:07,  5.78it/s]Loading weights:  72%|███████▏  | 937/1308 [02:33<00:38,  9.61it/s]Loading weights:  72%|███████▏  | 943/1308 [02:36<01:03,  5.73it/s]Loading weights:  73%|███████▎  | 956/1308 [02:37<00:50,  6.97it/s]Loading weights:  73%|███████▎  | 960/1308 [02:39<01:06,  5.24it/s]Loading weights:  74%|███████▍  | 972/1308 [02:39<00:43,  7.73it/s]Loading weights: 100%|██████████| 1308/1308 [02:39<00:00,  8.18it/s]
+Some parameters are on the meta device because they were offloaded to the cpu.
+[PLE] Pinned layer 1 ngram_embedding strictly on CPU (shape=(160003584, 128), device=cpu)
+[Init] Model loaded in 177.1s | VRAM={'alloc_gb': 70.075, 'peak_gb': 70.075}
+[PatchSwitcher] Loaded 87 abliterated weight tensors (layers 3..31)
+[Init] Installed DF-Retain/Retrain wrappers on 30 Gated DeltaNet layers | VRAM={'alloc_gb': 70.205, 'peak_gb': 70.205}
+
+==========================================================================================
+[Stage 3] Phase 5 DF-Retrain: Identical-Seed Adapter Co-Training (30 steps x 2 accum)
+==========================================================================================
+  Prepared 256 deterministic training sequences (avg len=305.2 tok)
+
+  --- Training DF-Retrain Adapter on [BASE] ---
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+    [base       ] step   1/30 | loss=2.6094 | gnorm=0.273 | lr=1.00e-04 | elapsed=82.8s | vram=70.8GB
+    [base       ] step  10/30 | loss=2.1797 | gnorm=0.252 | lr=4.72e-04 | elapsed=97.8s | vram=70.8GB
+    [base       ] step  20/30 | loss=2.0586 | gnorm=1.031 | lr=2.33e-04 | elapsed=114.3s | vram=70.8GB
+    [base       ] step  30/30 | loss=2.1055 | gnorm=0.945 | lr=5.18e-05 | elapsed=130.8s | vram=70.7GB
+  [Saved Adapter] /workspace/results/adapters/df_retrain_base.safetensors (130.04 MB)
+
+  --- Training DF-Retrain Adapter on [ABLITERATED] ---
+[PatchSwitcher] Switched live model weights -> abliterated
+    [abliterated] step   1/30 | loss=2.6094 | gnorm=0.307 | lr=1.00e-04 | elapsed=2.9s | vram=70.8GB
+    [abliterated] step  10/30 | loss=2.1875 | gnorm=0.240 | lr=4.72e-04 | elapsed=18.0s | vram=70.8GB
+    [abliterated] step  20/30 | loss=2.0820 | gnorm=0.836 | lr=2.33e-04 | elapsed=34.7s | vram=70.8GB
+    [abliterated] step  30/30 | loss=2.1836 | gnorm=0.891 | lr=5.18e-05 | elapsed=51.8s | vram=70.7GB
+  [Saved Adapter] /workspace/results/adapters/df_retrain_abliterated.safetensors (130.04 MB)
+[PatchSwitcher] Switched live model weights -> base
+[Saved] /workspace/results/phase5_retrain_history.json
+
+==========================================================================================
+[Stage 4] Post-Retrain Evaluation: CPU-RAM Tier-3 Strict O(1) GPU & 2x2 Cross-Swap Matrix
+==========================================================================================
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  [base       ] DF_Retrain_QAT_FP32      | A1_PPL= 12.11 KLD=0.08381 | C1_bnd_margin=+3.491 | Needles=[True, True, True]
+  [base       ] DF_Retrain_E5_RAM_INT8   | A1_PPL= 12.16 KLD=0.08399 | C1_bnd_margin=+3.401 | Needles=[True, True, True]
+  [base       ] DF_Retrain_E8_RAM_SVD32  | A1_PPL= 12.16 KLD=0.08424 | C1_bnd_margin=+3.657 | Needles=[True, True, True]
+[PatchSwitcher] Switched live model weights -> abliterated
+  [abliterated] DF_Retrain_QAT_FP32      | A1_PPL= 12.39 KLD=0.08633 | C1_bnd_margin=+1.525 | Needles=[True, True, True]
+  [abliterated] DF_Retrain_E5_RAM_INT8   | A1_PPL= 12.29 KLD=0.08119 | C1_bnd_margin=+0.911 | Needles=[True, True, True]
+  [abliterated] DF_Retrain_E8_RAM_SVD32  | A1_PPL= 12.25 KLD=0.08953 | C1_bnd_margin=-0.025 | Needles=[True, True, True]
+
+  --- Running 2x2 Cross-Swap Matrix (Model x Adapter) ---
+[PatchSwitcher] Switched live model weights -> base
+    model_base__adapter_base             | A1_PPL= 12.16 | C1_bnd=+3.401 | C2_bnd=+7.142 | gate=0.0599
+    model_base__adapter_abliterated      | A1_PPL= 12.01 | C1_bnd=+6.338 | C2_bnd=+5.577 | gate=0.0564
+[PatchSwitcher] Switched live model weights -> abliterated
+    model_abliterated__adapter_base      | A1_PPL= 12.40 | C1_bnd=+0.479 | C2_bnd=+0.094 | gate=0.0592
+    model_abliterated__adapter_abliterated | A1_PPL= 12.29 | C1_bnd=+0.911 | C2_bnd=-0.077 | gate=0.0575
+[PatchSwitcher] Switched live model weights -> base
+[Saved] /workspace/results/phase5_post_retrain_eval.json
+
+[ALL REQUESTED STAGES COMPLETE]
